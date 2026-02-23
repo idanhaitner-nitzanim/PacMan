@@ -173,4 +173,3 @@ class PacmanGame(arcade.View):
         elif key in (arcade.key.LEFT, arcade.key.RIGHT):
             self.player.change_x = 0
 
-    def vblablj m dkljkn dlkj dlkjkljhkld:
